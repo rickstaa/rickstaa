@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Rick Staa&#39;s GitHub Stats, Rank: S</title>
-        <desc id="descId">Total Stars Earned: 2891, Total Commits  : 33589, Total PRs: 3028, Total PRs Reviewed: 166, Total Issues: 1117, Total Discussions Answered: 116, Contributed to (last year): 64, Contributed to (all time): 292</desc>
+        <desc id="descId">Total Stars Earned: 2891, Total Commits  : 33589, Total PRs: 3030, Total PRs Reviewed: 166, Total Issues: 1118, Total Discussions Answered: 116, Contributed to (last year): 64, Contributed to (all time): 292</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
