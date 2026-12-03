@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Rick Staa&#39;s GitHub Stats, Rank: S</title>
-        <desc id="descId">Total Stars Earned: 2896, Total Commits  : 33775, Total PRs: 3041, Total PRs Reviewed: 169, Total Issues: 1122, Total Discussions Answered: 116, Contributed to (last year): 71, Contributed to (all time): 299</desc>
+        <desc id="descId">Total Stars Earned: 2896, Total Commits  : 33776, Total PRs: 3041, Total PRs Reviewed: 169, Total Issues: 1122, Total Discussions Answered: 116, Contributed to (last year): 71, Contributed to (all time): 299</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 1.8261802061260217;
+        stroke-dashoffset: 1.8261802061240575;
       }
     }
   
